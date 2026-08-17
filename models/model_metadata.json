@@ -1,0 +1,71 @@
+{
+  "nom_modele": "XGBoost + scale_pos_weight (one-hot)",
+  "algorithme": "XGBClassifier",
+  "hyperparametres": {
+    "learning_rate": 0.1,
+    "max_depth": 6,
+    "n_estimators": 300,
+    "random_state": 42,
+    "scale_pos_weight": 0.12125215604242358
+  },
+  "encodage_categoriel": "OneHotEncoder(handle_unknown=\"ignore\") intégré au pipeline",
+  "cible": "Delay = 1 si Delivery_Time > 60 minutes (seuil expérimental POC, pas un SLA réel)",
+  "moment_de_prediction": "à la commande / planification, avant l'exécution de la livraison",
+  "features_ordre": [
+    "Weather",
+    "Traffic",
+    "Vehicle",
+    "Area",
+    "Category",
+    "Time_Slot",
+    "Distance_KM",
+    "Order_Hour",
+    "Agent_Age",
+    "Order_Rating",
+    "Order_DayOfWeek",
+    "Is_Weekend",
+    "Coord_Invalid"
+  ],
+  "features_categorielles": [
+    "Weather",
+    "Traffic",
+    "Vehicle",
+    "Area",
+    "Category",
+    "Time_Slot"
+  ],
+  "features_numeriques": [
+    "Distance_KM",
+    "Order_Hour",
+    "Agent_Age",
+    "Order_Rating",
+    "Order_DayOfWeek",
+    "Is_Weekend",
+    "Coord_Invalid"
+  ],
+  "features_exclues_fuite": [
+    "Delivery_Time",
+    "Pickup_Delay"
+  ],
+  "seuil_decision": 0.5,
+  "split": {
+    "train": 30553,
+    "validation": 6547,
+    "test": 6548,
+    "stratifie": true,
+    "random_state": 42
+  },
+  "metriques_test": {
+    "Accuracy": 0.9027,
+    "Precision_1": 0.9774,
+    "Recall_1": 0.912,
+    "F1_1": 0.9436,
+    "Precision_0": 0.5323,
+    "Recall_0": 0.8263,
+    "F1_0": 0.6475,
+    "F1_macro": 0.7955,
+    "ROC_AUC": 0.964,
+    "PR_AUC_classe1": 0.9954,
+    "PR_AUC_classe0": 0.8313
+  }
+}

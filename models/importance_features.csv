@@ -1,0 +1,14 @@
+,Gain XGBoost (%),Perte de ROC-AUC si permutée (pts)
+Category,72.28,31.1
+Weather,8.25,4.04
+Traffic,7.52,2.93
+Area,3.86,0.49
+Agent_Age,2.46,7.96
+Time_Slot,1.57,0.05
+Vehicle,1.52,0.37
+Order_Rating,1.01,2.52
+Distance_KM,0.66,2.6
+Order_Hour,0.31,-0.01
+Order_DayOfWeek,0.29,0.03
+Coord_Invalid,0.27,-0.02
+Is_Weekend,0.0,0.0
