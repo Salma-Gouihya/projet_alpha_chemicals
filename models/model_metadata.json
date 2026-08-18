@@ -21,7 +21,6 @@
     "Distance_KM",
     "Order_Hour",
     "Agent_Age",
-    "Order_Rating",
     "Order_DayOfWeek",
     "Is_Weekend",
     "Coord_Invalid"
@@ -38,14 +37,14 @@
     "Distance_KM",
     "Order_Hour",
     "Agent_Age",
-    "Order_Rating",
     "Order_DayOfWeek",
     "Is_Weekend",
     "Coord_Invalid"
   ],
   "features_exclues_fuite": [
     "Delivery_Time",
-    "Pickup_Delay"
+    "Pickup_Delay",
+    "Order_Rating"
   ],
   "seuil_decision": 0.5,
   "split": {
@@ -56,16 +55,16 @@
     "random_state": 42
   },
   "metriques_test": {
-    "Accuracy": 0.9027,
-    "Precision_1": 0.9774,
-    "Recall_1": 0.912,
-    "F1_1": 0.9436,
-    "Precision_0": 0.5323,
-    "Recall_0": 0.8263,
-    "F1_0": 0.6475,
-    "F1_macro": 0.7955,
-    "ROC_AUC": 0.964,
-    "PR_AUC_classe1": 0.9954,
-    "PR_AUC_classe0": 0.8313
+    "Accuracy": 0.8903,
+    "Precision_1": 0.9764,
+    "Recall_1": 0.8988,
+    "F1_1": 0.936,
+    "Precision_0": 0.4957,
+    "Recall_0": 0.8206,
+    "F1_0": 0.6181,
+    "F1_macro": 0.777,
+    "ROC_AUC": 0.9599,
+    "PR_AUC_classe1": 0.9949,
+    "PR_AUC_classe0": 0.824
   }
 }

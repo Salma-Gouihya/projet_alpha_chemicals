@@ -4,6 +4,12 @@ Périmètre : `01_EDA.ipynb`, `02_ETL.ipynb`, `03_ML.ipynb`, datasets, modèle e
 **Le dashboard Power BI et les fichiers `.pbix` n'ont pas été touchés** (aucun `.pbix` n'est d'ailleurs versionné
 dans le dépôt). Les recommandations Power BI, à appliquer manuellement, sont en section L.
 
+> **Mise à jour ultérieure** — une analyse de robustesse a depuis été menée (`RAPPORT_ROBUSTESSE.md`) : `Order_Rating`
+> a été **retirée** du modèle final (disponibilité au moment de la prédiction non vérifiable) et le modèle a été
+> réentraîné. Les métriques finales de référence sont désormais celles de ce second rapport (test : accuracy 89,03 %,
+> ROC-AUC 95,99 %, PR-AUC classe 0 82,40 %). Les chiffres ci-dessous restent ceux de la version incluant
+> `Order_Rating` et sont conservés à titre d'historique de l'audit.
+
 Toutes les métriques citées proviennent de l'exécution complète des notebooks (sorties conservées dans les
 fichiers `.ipynb`) et des exports `models/comparaison_modeles_validation.csv` et
 `models/comparaison_modeles_test.csv`.
@@ -306,8 +312,10 @@ d'origine : un simple *Actualiser* suffit, aucune visualisation existante ne dev
 7. Créer une page dédiée contenant :
    - le **tableau de comparaison des modèles** (importer `models/comparaison_modeles_test.csv`) ;
    - une carte indiquant le **modèle retenu** : XGBoost + `scale_pos_weight` (one-hot) ;
-   - les **KPI de test** : ROC-AUC 96,4 % · PR-AUC classe 0 83,1 % · rappel retard 91,2 % · rappel à l'heure 82,6 % ;
-   - la **matrice de confusion** (585 / 123 / 514 / 5 326) sous forme de matrice ou de visuel 2×2 ;
+   - les **KPI de test** (modèle actuel, sans `Order_Rating`) : ROC-AUC 96,0 % · PR-AUC classe 0 82,4 % · rappel
+     retard 89,9 % · rappel à l'heure 82,1 % ;
+   - la **matrice de confusion** (581 / 127 / 591 / 5 249) sous forme de matrice ou de visuel 2×2 ;
+   - une note de généralisation : *hors Grocery, ROC-AUC 91,4 %* (voir `RAPPORT_ROBUSTESSE.md`) ;
    - le **top 10 des importances** (importer `models/importance_features.csv`), avec la mention
      *« importance pour le modèle — ne démontre pas de causalité »* ;
    - une note sur le **moment de prédiction** (à la commande, avant exécution) et sur les variables exclues pour
