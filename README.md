@@ -18,12 +18,14 @@ models/
   comparaison_modeles_*.csv         # comparaison des modèles (validation / test)
   importance_features.csv           # importance des features du modèle final
   robustesse_grocery.csv            # expériences de robustesse (dépendance à la catégorie Grocery)
+powerbi/                            # tables auxiliaires exportées pour le dashboard (scripts/export_powerbi.py)
 notebooks/
   01_EDA.ipynb                      # exploration et diagnostic qualité
   02_ETL.ipynb                      # nettoyage, corrections, feature engineering, export
   03_ML.ipynb                       # fuite de données, modélisation, sélection, artefacts
   legacy/                           # versions initiales des notebooks (sauvegarde)
 RAPPORT_AMELIORATIONS.md            # audit, décisions, résultats, recommandations Power BI
+GUIDE_POWERBI.md                    # plan détaillé du dashboard (mesures DAX, pages, visuels)
 RAPPORT_ROBUSTESSE.md               # robustesse Grocery, décision Order_Rating, modèle final
 ```
 
@@ -108,5 +110,11 @@ l'entraînement.
 
 Le dashboard n'est pas versionné ici et n'est pas modifié par ce pipeline. Le fichier
 `data/processed/deliverytime_clean.csv` conserve **toutes** les colonnes de la version précédente (mêmes noms,
-mêmes valeurs) ; les nouvelles colonnes sont ajoutées. Les recommandations d'évolution du dashboard sont listées
-dans `RAPPORT_AMELIORATIONS.md` (section L) et complétées dans `RAPPORT_ROBUSTESSE.md`.
+mêmes valeurs) ; les nouvelles colonnes sont ajoutées.
+
+**`GUIDE_POWERBI.md`** décrit le dashboard cible page par page (mesures DAX, visuels, formulations à employer).
+Les tables auxiliaires qu'il utilise sont dans `powerbi/` et se régénèrent avec :
+
+```bash
+python scripts/export_powerbi.py
+```

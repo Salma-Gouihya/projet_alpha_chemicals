@@ -1,0 +1,56 @@
+Modèle,Taux_retard_donnees,Metrique,Valeur
+"A. Complet, avec Category (modèle final)",0.8918621700879765,Accuracy,0.8903481979230299
+"B. Hors Grocery, avec Category",0.950390625,Accuracy,0.8357747395833334
+"B2. Hors Grocery, sans Category",0.950390625,Accuracy,0.8299153645833334
+"C. Complet, sans Category",0.8918621700879765,Accuracy,0.7503054367745876
+"D. Complet, Category -> indicateur Grocery",0.8918621700879765,Accuracy,0.8889737324373854
+"A. Complet, avec Category (modèle final)",0.8918621700879765,Precision_1,0.976376488095238
+"B. Hors Grocery, avec Category",0.950390625,Precision_1,0.9896593673965935
+"B2. Hors Grocery, sans Category",0.950390625,Precision_1,0.9909873002867676
+"C. Complet, sans Category",0.8918621700879765,Precision_1,0.9244902079547748
+"D. Complet, Category -> indicateur Grocery",0.8918621700879765,Precision_1,0.977939801832118
+"A. Complet, avec Category (modèle final)",0.8918621700879765,Recall_1,0.8988013698630137
+"B. Hors Grocery, avec Category",0.950390625,Recall_1,0.8359308100702175
+"B2. Hors Grocery, sans Category",0.950390625,Recall_1,0.8285665353656448
+"C. Complet, sans Category",0.8918621700879765,Recall_1,0.7840753424657534
+"D. Complet, Category -> indicateur Grocery",0.8918621700879765,Recall_1,0.8957191780821918
+"A. Complet, avec Category (modèle final)",0.8918621700879765,F1_1,0.9359843081312412
+"B. Hors Grocery, avec Category",0.950390625,F1_1,0.9063225327267664
+"B2. Hors Grocery, sans Category",0.950390625,F1_1,0.9025277492771197
+"C. Complet, sans Category",0.8918621700879765,F1_1,0.84851292504401
+"D. Complet, Category -> indicateur Grocery",0.8918621700879765,F1_1,0.9350254714451692
+"A. Complet, avec Category (modèle final)",0.8918621700879765,Precision_0,0.4957337883959044
+"B. Hors Grocery, avec Category",0.950390625,Precision_0,0.2095709570957095
+"B2. Hors Grocery, sans Category",0.950390625,Precision_0,0.2068145800316957
+"C. Complet, sans Category",0.8918621700879765,Precision_0,0.2094043887147335
+"D. Complet, Category -> indicateur Grocery",0.8918621700879765,Precision_0,0.4920767306088407
+"A. Complet, avec Category (modèle final)",0.8918621700879765,Recall_0,0.8206214689265536
+"B. Hors Grocery, avec Category",0.950390625,Recall_0,0.8327868852459016
+"B2. Hors Grocery, sans Category",0.950390625,Recall_0,0.8557377049180328
+"C. Complet, sans Category",0.8918621700879765,Recall_0,0.4717514124293785
+"D. Complet, Category -> indicateur Grocery",0.8918621700879765,Recall_0,0.8333333333333334
+"A. Complet, avec Category (modèle final)",0.8918621700879765,F1_0,0.6180851063829788
+"B. Hors Grocery, avec Category",0.950390625,F1_0,0.3348714568226763
+"B2. Hors Grocery, sans Category",0.950390625,F1_0,0.3331206126356094
+"C. Complet, sans Category",0.8918621700879765,F1_0,0.2900564481111594
+"D. Complet, Category -> indicateur Grocery",0.8918621700879765,F1_0,0.6187729417933928
+"A. Complet, avec Category (modèle final)",0.8918621700879765,F1_macro,0.77703470725711
+"B. Hors Grocery, avec Category",0.950390625,F1_macro,0.6205969947747213
+"B2. Hors Grocery, sans Category",0.950390625,F1_macro,0.6178241809563645
+"C. Complet, sans Category",0.8918621700879765,F1_macro,0.5692846865775847
+"D. Complet, Category -> indicateur Grocery",0.8918621700879765,F1_macro,0.776899206619281
+"A. Complet, avec Category (modèle final)",0.8918621700879765,ROC_AUC,0.9599065958517145
+"B. Hors Grocery, avec Category",0.950390625,ROC_AUC,0.9136355596483792
+"B2. Hors Grocery, sans Category",0.950390625,ROC_AUC,0.9119395023288852
+"C. Complet, sans Category",0.8918621700879765,ROC_AUC,0.6657939352604287
+"D. Complet, Category -> indicateur Grocery",0.8918621700879765,ROC_AUC,0.9601085442303228
+"A. Complet, avec Category (modèle final)",0.8918621700879765,PR_AUC_classe1,0.9948745310068654
+"B. Hors Grocery, avec Category",0.950390625,PR_AUC_classe1,0.995275649788149
+"B2. Hors Grocery, sans Category",0.950390625,PR_AUC_classe1,0.9951775264243956
+"C. Complet, sans Category",0.8918621700879765,PR_AUC_classe1,0.9307145603435428
+"D. Complet, Category -> indicateur Grocery",0.8918621700879765,PR_AUC_classe1,0.9949027262463584
+"A. Complet, avec Category (modèle final)",0.8918621700879765,PR_AUC_classe0,0.8240246904905194
+"B. Hors Grocery, avec Category",0.950390625,PR_AUC_classe0,0.2747113169057708
+"B2. Hors Grocery, sans Category",0.950390625,PR_AUC_classe0,0.2698601365662892
+"C. Complet, sans Category",0.8918621700879765,PR_AUC_classe0,0.2207253986775496
+"D. Complet, Category -> indicateur Grocery",0.8918621700879765,PR_AUC_classe0,0.8231134330867415

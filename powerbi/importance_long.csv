@@ -1,0 +1,25 @@
+Feature,Mesure,Valeur
+Category,Gain XGBoost (%),73.99
+Weather,Gain XGBoost (%),7.71
+Traffic,Gain XGBoost (%),7.57
+Area,Gain XGBoost (%),4.15
+Agent_Age,Gain XGBoost (%),2.24
+Time_Slot,Gain XGBoost (%),1.52
+Vehicle,Gain XGBoost (%),1.43
+Distance_KM,Gain XGBoost (%),0.61
+Order_Hour,Gain XGBoost (%),0.31
+Order_DayOfWeek,Gain XGBoost (%),0.28
+Coord_Invalid,Gain XGBoost (%),0.19
+Is_Weekend,Gain XGBoost (%),0.0
+Category,Perte de ROC-AUC si permutée (pts),30.88
+Weather,Perte de ROC-AUC si permutée (pts),4.43
+Traffic,Perte de ROC-AUC si permutée (pts),3.15
+Area,Perte de ROC-AUC si permutée (pts),0.58
+Agent_Age,Perte de ROC-AUC si permutée (pts),9.54
+Time_Slot,Perte de ROC-AUC si permutée (pts),0.04
+Vehicle,Perte de ROC-AUC si permutée (pts),0.65
+Distance_KM,Perte de ROC-AUC si permutée (pts),2.89
+Order_Hour,Perte de ROC-AUC si permutée (pts),0.06
+Order_DayOfWeek,Perte de ROC-AUC si permutée (pts),0.05
+Coord_Invalid,Perte de ROC-AUC si permutée (pts),-0.03
+Is_Weekend,Perte de ROC-AUC si permutée (pts),0.0

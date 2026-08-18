@@ -1,0 +1,5 @@
+Reel,Predit,Nb_livraisons,Type
+Réel : à l'heure,Prédit : à l'heure,581,Vrais négatifs
+Réel : à l'heure,Prédit : en retard,127,Faux positifs
+Réel : en retard,Prédit : à l'heure,591,Faux négatifs
+Réel : en retard,Prédit : en retard,5249,Vrais positifs
