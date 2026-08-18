@@ -1,0 +1,12 @@
+Metrique,Valeur
+Accuracy,0.8903
+Precision_1,0.9764
+Recall_1,0.8988
+F1_1,0.936
+Precision_0,0.4957
+Recall_0,0.8206
+F1_0,0.6181
+F1_macro,0.777
+ROC_AUC,0.9599
+PR_AUC_classe1,0.9949
+PR_AUC_classe0,0.824

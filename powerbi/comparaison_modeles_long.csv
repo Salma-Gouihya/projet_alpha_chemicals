@@ -1,0 +1,78 @@
+Modèle,Metrique,Valeur
+"Baseline (toujours ""retard"")",Accuracy,0.8918753817959683
+Régression logistique (balanced),Accuracy,0.8743127672571778
+Random Forest (balanced),Accuracy,0.9303604153940136
+XGBoost (label enc.),Accuracy,0.9509773976786804
+XGBoost (one-hot),Accuracy,0.9497556505803298
+XGBoost + scale_pos_weight (label enc.),Accuracy,0.8952351863164325
+XGBoost + scale_pos_weight (one-hot),Accuracy,0.8903481979230299
+"Baseline (toujours ""retard"")",Precision_1,0.8918753817959683
+Régression logistique (balanced),Precision_1,0.9755450236966824
+Random Forest (balanced),Precision_1,0.9630202958376332
+XGBoost (label enc.),Precision_1,0.954238683127572
+XGBoost (one-hot),Precision_1,0.9535802469135802
+XGBoost + scale_pos_weight (label enc.),Precision_1,0.97493549576115
+XGBoost + scale_pos_weight (one-hot),Precision_1,0.976376488095238
+"Baseline (toujours ""retard"")",Recall_1,1.0
+Régression logistique (balanced),Recall_1,0.8811643835616438
+Random Forest (balanced),Recall_1,0.9587328767123288
+XGBoost (label enc.),Recall_1,0.99263698630137
+XGBoost (one-hot),Recall_1,0.9919520547945204
+XGBoost + scale_pos_weight (label enc.),Recall_1,0.9058219178082192
+XGBoost + scale_pos_weight (one-hot),Recall_1,0.8988013698630137
+"Baseline (toujours ""retard"")",F1_1,0.9428479173393608
+Régression logistique (balanced),F1_1,0.9259559154295997
+Random Forest (balanced),F1_1,0.9608718036725588
+XGBoost (label enc.),F1_1,0.9730591691145616
+XGBoost (one-hot),F1_1,0.9723877465379772
+XGBoost + scale_pos_weight (label enc.),F1_1,0.9391088230072784
+XGBoost + scale_pos_weight (one-hot),F1_1,0.9359843081312412
+"Baseline (toujours ""retard"")",Precision_0,0.0
+Régression logistique (balanced),Precision_0,0.4548311076197958
+Random Forest (balanced),Precision_0,0.6716621253405994
+XGBoost (label enc.),Precision_0,0.9090909090909092
+XGBoost (one-hot),Precision_0,0.9006342494714588
+XGBoost + scale_pos_weight (label enc.),Precision_0,0.5098039215686274
+XGBoost + scale_pos_weight (one-hot),Precision_0,0.4957337883959044
+"Baseline (toujours ""retard"")",Recall_0,0.0
+Régression logistique (balanced),Recall_0,0.8177966101694916
+Random Forest (balanced),Recall_0,0.6963276836158192
+XGBoost (label enc.),Recall_0,0.6073446327683616
+XGBoost (one-hot),Recall_0,0.6016949152542372
+XGBoost + scale_pos_weight (label enc.),Recall_0,0.807909604519774
+XGBoost + scale_pos_weight (one-hot),Recall_0,0.8206214689265536
+"Baseline (toujours ""retard"")",F1_0,0.0
+Régression logistique (balanced),F1_0,0.5845532559313478
+Random Forest (balanced),F1_0,0.6837725381414702
+XGBoost (label enc.),F1_0,0.7281964436917866
+XGBoost (one-hot),F1_0,0.7214225232853514
+XGBoost + scale_pos_weight (label enc.),F1_0,0.6251366120218579
+XGBoost + scale_pos_weight (one-hot),F1_0,0.6180851063829788
+"Baseline (toujours ""retard"")",F1_macro,0.4714239586696803
+Régression logistique (balanced),F1_macro,0.7552545856804738
+Random Forest (balanced),F1_macro,0.8223221709070145
+XGBoost (label enc.),F1_macro,0.850627806403174
+XGBoost (one-hot),F1_macro,0.8469051349116643
+XGBoost + scale_pos_weight (label enc.),F1_macro,0.7821227175145682
+XGBoost + scale_pos_weight (one-hot),F1_macro,0.77703470725711
+"Baseline (toujours ""retard"")",ROC_AUC,0.5
+Régression logistique (balanced),ROC_AUC,0.9402363400665584
+Random Forest (balanced),ROC_AUC,0.954891020431855
+XGBoost (label enc.),ROC_AUC,0.9557452499806516
+XGBoost (one-hot),ROC_AUC,0.9590898537264916
+XGBoost + scale_pos_weight (label enc.),ROC_AUC,0.9578825168330624
+XGBoost + scale_pos_weight (one-hot),ROC_AUC,0.9599065958517145
+"Baseline (toujours ""retard"")",PR_AUC_classe1,0.8918753817959683
+Régression logistique (balanced),PR_AUC_classe1,0.9917543591178763
+Random Forest (balanced),PR_AUC_classe1,0.994146163852914
+XGBoost (label enc.),PR_AUC_classe1,0.9943092969973084
+XGBoost (one-hot),PR_AUC_classe1,0.9947589608523488
+XGBoost + scale_pos_weight (label enc.),PR_AUC_classe1,0.9946108933031208
+XGBoost + scale_pos_weight (one-hot),PR_AUC_classe1,0.9948745310068654
+"Baseline (toujours ""retard"")",PR_AUC_classe0,0.1081246182040317
+Régression logistique (balanced),PR_AUC_classe0,0.7923304731760419
+Random Forest (balanced),PR_AUC_classe0,0.8139074256301018
+XGBoost (label enc.),PR_AUC_classe0,0.8133309101981528
+XGBoost (one-hot),PR_AUC_classe0,0.8220220185849821
+XGBoost + scale_pos_weight (label enc.),PR_AUC_classe0,0.817133664881901
+XGBoost + scale_pos_weight (one-hot),PR_AUC_classe0,0.8240246904905194

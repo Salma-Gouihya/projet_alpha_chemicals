@@ -1,0 +1,9 @@
+Indicateur,Valeur,Commentaire
+Lignes en entrée,43648.0,
+Lignes en sortie,43648.0,aucune suppression
+Doublons détectés,0.0,
+Latitudes magasin de signe inversé corrigées,156.0,"distance max 6 884 km -> 20,97 km"
+Lignes à coordonnées nulles signalées,3495.0,conservées et marquées via Coord_Invalid
+Distance max avant correction (km),6884.73,
+Distance max après correction (km),20.97,
+Valeurs cappées / winsorisées,0.0,aucune : cause identifiée et corrigée
